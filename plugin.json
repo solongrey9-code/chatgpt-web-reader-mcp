@@ -1,0 +1,12 @@
+{
+  "name": "chatgpt-web-reader",
+  "displayName": "ChatGPT Web Reader (快读历史与实时现状)",
+  "description": "Read-only MCP tools and skills for high-speed bulk reading, cross-chat search, Markdown export, and live status monitoring of logged-in ChatGPT web conversations and Projects.",
+  "version": "2.0.0",
+  "author": { "name": "local" },
+  "suggestedPrompts": [
+    "用 chatgpt_live_overview 一键读现状，找出最近更新和仍在生成的对话。",
+    "用 chatgpt_batch_read 快读指定项目里的几十条对话，再用 chatgpt_search 检索关键词。",
+    "用 chatgpt_read_conversation 读取指定对话最新六轮，再用 chatgpt_export_conversation 导出 Markdown。"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "chatgpt-web-reader": {
+      "command": "node",
+      "args": ["/path/to/chatgpt-web-reader-mcp/server/index.mjs"],
+      "env": {
+        "CHATGPT_WEB_READER_CDP_URL": "http://127.0.0.1:9222"
+      }
+    }
+  }
+}

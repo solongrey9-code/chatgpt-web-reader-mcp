@@ -1,0 +1,9 @@
+node_modules/
+bridge-config.json
+mcp_config.json
+*.sqlite
+*.sqlite3
+*.db
+.env
+.DS_Store
+Thumbs.db
